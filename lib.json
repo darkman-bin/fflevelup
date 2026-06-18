@@ -1,0 +1,29 @@
+{
+    "url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostbotlvl@main/lib.zip",
+    "version": "9.1.19",
+    "bg_image": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostbotlvl@main/bg_image.jpg",
+    "ff_version": "53 OB",
+    "app_version": "9.1.19",
+    "server_status": "Connected",
+    "mandatory_transfer": false,
+    "mandatory_transfer_url": "",
+    "show_message": true,
+    "message_text": "✅ Supported Regions:\n\nIt currently works only in:\n\n✅ Russia\n\n✅ Europe\n\n✅ Middle East\n\n✅ South America\n\n✅ Bangladesh\n\n✅ Brazil\n\n✅ Indonesia\n\n❌ India\n\n\nIf you would like support for a server in your region, please contact me via Instagram.\n\n\n🔵 Note: The bot undergoes temporary maintenance every 24 hours\n\n\n🔴 भारतीय सर्वर को हटा दिया गया है।\n\nभारतीय सर्वर एक पुरानी सुरक्षा प्रणाली का उपयोग करता है जो अकाउंट के लिए खतरनाक है।\n\nभारतीय सर्वर को प्रतिबंधित कर दिया गया है।\n\n\n© 2030",
+    "urls": {
+        "redirect": "https://ghostbotlvlkey.vercel.app/",
+        "faq": "https://ghostfree.free.bg/Questions.html",
+        "instagram": "https://www.instagram.com/ghost.auth",
+        "activation": "https://ghostbotlvlkey.vercel.app/"
+    },
+    "design": {
+        "app_title": "GHOST BOT",
+        "app_title_color": "#E50914",
+        "app_title_size": 20.0,
+        "badge_text": " LVL UP",
+        "badge_color": "#FFFFFF",
+        "badge_size": 16.0,
+        "version_text": "ghostbotlvl",
+        "version_color": "#444444",
+        "version_size": 10.0
+    }
+}
